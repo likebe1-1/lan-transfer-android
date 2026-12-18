@@ -34,8 +34,21 @@
 
 ## 下载安装包
 
-> **更新方式**：从 **F-Droid / IzzyOnDroid** 安装的版本由商店客户端负责更新（该渠道版本已关闭应用内更新）；
+> **更新方式**：从 **F-Droid 仓库**安装的版本由 F-Droid 客户端负责更新（该渠道版本已关闭应用内更新）；
 > 如需**应用内更新**，请使用本仓库 GitHub / Gitee 发布的正式版（同一签名，可直接覆盖安装并保留数据）。
+
+### 自建 F-Droid 仓库（保留开发者签名）
+
+可以把下面的仓库地址添加到 F-Droid 客户端（设置 → 仓库 → +），即可安装与更新 LanLink，无需第三方审核：
+
+```
+https://likebe1-1.github.io/lan-transfer-android/fdroid/repo
+```
+
+- 仓库签名指纹（SHA-256）：`B8:A8:84:B9:A4:36:2F:89:31:80:3D:AA:66:51:63:8E:CD:F4:4C:5F:46:0F:3B:9F:AF:14:A2:A6:7D:3B:72:93`
+- 详细步骤见 [docs/fdroid/index.html](https://likebe1-1.github.io/lan-transfer-android/fdroid/index.html) 或 `docs/fdroid/index.html`；
+- 仓库中为 `fdroid` flavor（关闭应用内更新、无安装权限），APK 仍由开发者密钥签名，可与官网/GitHub/Gitee 版本互相覆盖安装；
+- 维护脚本：`python scripts/fdroid_repo.py`（发版后刷新仓库索引；签名密钥在 `~/.lanlink/fdroid-repo-keystore.p12`，请离线备份）。
 
 历史版本签名 APK 已发布在 [GitHub Releases](https://github.com/likebe1-1/lan-transfer-android/releases)（要求 Android 10+ / minSdk 29）：
 

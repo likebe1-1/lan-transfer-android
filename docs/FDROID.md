@@ -6,8 +6,9 @@
 | Gitee Releases | ✅ 已同步 | 自己 | 应用内更新 / 站内下载 | `docs/gitee/` |
 | 官网 + 下载页（GitHub Pages） | ✅ 在线 | 自己 | 镜像自动回落 | `docs/index.html`、`docs/downloads.html` |
 | 蓝奏云 | ✅ 已配密码 | 自己 | 手动 | 官网 FAQ |
-| **IzzyOnDroid** | 🔄 **已提交 #939，审核中** | 自己 | izzy 客户端自动跟进 Release | `docs/fdroid/izzy-issue-form.md` |
-| **F-Droid 主库** | 📝 材料已备，待提交 MR | F-Droid 密钥（或 RB） | F-Droid 客户端 | `docs/fdroid/com.manst.lantransfer.yml` |
+| **IzzyOnDroid** | ❌ **已拒（#939，AI 政策）** | 自己 | — | `docs/fdroid/izzy-issue-form.md`（记录） |
+| **自建 F-Droid 仓库** | ✅ **已上线** | 自己 | F-Droid 客户端 | `docs/fdroid/repo/`、`scripts/fdroid_repo.py` |
+| **F-Droid 主库** | 📝 材料已备，待提交 MR（可选） | F-Droid 密钥（或 RB） | F-Droid 客户端 | `docs/fdroid/com.manst.lantransfer.yml` |
 | **酷安** | 📝 材料已备，待发布 | 自己 | 应用内更新（用 github flavor） | `docs/distribution/coolapk.md` |
 | **Aptoide** | 📝 材料已备，待上传 | 自己 | Aptoide Uploader / 应用内更新 | `docs/distribution/aptoide.md` |
 | 自建 F-Droid 仓库 | 可选，未做 | 自己 | fdroidserver index | — |
@@ -70,7 +71,53 @@
 > 该 APK 需要上传到某个公开位置供 izzy 审核附加/下载（izzy 通常要求开发者把 APK 挂在 Release 上）。
 > 方案：在 v2.3.1 Release 里**追加**一个资产 `LanLink-v2.3.1-fdroid-universal.apk`（不影响现有 github 版资产与 update.json）。
 
-## 提交 IzzyOnDroid（推荐先做）
+## 自建 F-Droid 仓库（已上线）
+
+**仓库地址**：`https://likebe1-1.github.io/lan-transfer-android/fdroid/repo`
+**仓库签名指纹（SHA-256）**：`B8:A8:84:B9:A4:36:2F:89:31:80:3D:AA:66:51:63:8E:CD:F4:4C:5F:46:0F:3B:9F:AF:14:A2:A6:7D:3B:72:93`
+
+### 工作原理
+
+- 使用官方 `fdroidserver` 生成标准 F-Droid 索引（`index-v1.jar` / `index-v2.json` / `entry.json`），索引由**独立的仓库签名密钥**签名；
+- 索引中的 APK 是 **fdroid flavor**（关闭应用内更新、移除 `REQUEST_INSTALL_PACKAGES`），仍由开发者发布密钥（CN=LanTransfer）签名；
+- 站点文件托管在 GitHub Pages 的 `docs/fdroid/repo/`，用户添加仓库地址后由 F-Droid 客户端拉取索引与 APK；
+- 仓库只保留最新版本 APK；旧版本用户不受影响。
+
+### 用户添加步骤
+
+1. F-Droid 客户端 → 设置 → 仓库 → +；
+2. 粘贴仓库地址；首次会显示仓库签名指纹，核对与上方一致；
+3. 返回首页下拉刷新，搜索 LanLink 安装；之后客户端提示更新。
+
+页面：`docs/fdroid/index.html`（线上 https://likebe1-1.github.io/lan-transfer-android/fdroid/index.html）。
+
+### 发版后刷新仓库
+
+```bash
+# 1) 构建 fdroid flavor（若已有最新 release 产物可跳过）
+cmd /c "scripts\\gw.cmd" :app:assembleFdroidRelease --console=plain
+# 2) 刷新索引并同步到 docs/fdroid/repo
+python scripts/fdroid_repo.py
+# 3) 提交推送
+git add docs/fdroid/repo && git commit -m "chore(fdroid): 刷新仓库到 vX.Y.Z" && git push
+```
+
+也可 `python scripts/fdroid_repo.py --build` 一步完成构建 + 刷新。
+
+### 密钥与备份（重要）
+
+| 文件 | 位置 | 说明 |
+| --- | --- | --- |
+| 仓库签名密钥 | `~/.lanlink/fdroid-repo-keystore.p12`（别名 `repokey`，PKCS12） | **丢失后已添加仓库的用户将无法再收到更新**，请与发布密钥一起离线备份 |
+| 密钥口令 | `~/.lanlink/fdroid-repo-keystore.pass` | 不入库；`config.yml` 由脚本在本地生成 |
+| 工作目录 | `fdroid-work/`（已 gitignore） | `config.yml`、metadata、repo 输出；可随时由脚本重建 |
+
+> 注意：该仓库是**自建仓库**，与 F-Droid 主库无关；添加仓库时会显示仓库签名指纹，用户应核对后再信任。
+
+## 提交 IzzyOnDroid（已于 2026-11-22 被拒）
+
+> **结果**：issue #939 被关闭，理由：LLM 辅助开发程度超出 IzzyOnDroid 的 AI 政策（"Vibe-coded apps will be rejected"）。不再重复提交；替代方案见上方「自建 F-Droid 仓库」。
+## 历史记录：IzzyOnDroid 提交材料
 
 **提交入口**：https://codeberg.org/IzzyOnDroid/repodata/issues （新建 issue，标题建议 `[App Inclusion] LanLink`）
 

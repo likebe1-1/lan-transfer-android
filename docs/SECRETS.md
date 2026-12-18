@@ -216,3 +216,15 @@ git log --all -S 'GITEE_TOKEN' --oneline -- scripts docs
 | 日期 | 对象 | 操作（生成/轮换/吊销/备份/恢复演练） | 执行人 | 备注 |
 | --- | --- | --- | --- | --- |
 | 2026-11-22 | 全部签名材料 | 新增离线备份脚本与本节文档（未执行真实备份） | secret-keeper | 备份命令见 §3.1 |
+
+
+## F-Droid 自建仓库签名密钥（2026-12 新增）
+
+| 文件 | 位置 | 用途 | 丢失后果 |
+| --- | --- | --- | --- |
+| `fdroid-repo-keystore.p12` | `~/.lanlink/`（本地） | 给 F-Droid 仓库索引签名（别名 `repokey`） | **已添加仓库的用户无法再收到更新**（需换新密钥并让用户重新添加仓库） |
+| `fdroid-repo-keystore.pass` | `~/.lanlink/` | 密钥口令 | 同上 |
+
+- 备份方式：与发布密钥、更新清单私钥一起离线备份（如 BitLocker 加密 U 盘），不要提交到仓库；
+- 指纹（SHA-256）：`B8:A8:84:B9:A4:36:2F:89:31:80:3D:AA:66:51:63:8E:CD:F4:4C:5F:46:0F:3B:9F:AF:14:A2:A6:7D:3B:72:93`；
+- 生成与使用：`scripts/fdroid_repo.py`（会从 `~/.lanlink/` 读取密钥与口令，在本地生成 `fdroid-work/config.yml`）。

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LanLink 自建 F-Droid 仓库 · 添加指南</title>
+<meta name="description" content="LanLink 自建 F-Droid 仓库：用 F-Droid 客户端添加仓库地址即可安装与更新，保留开发者签名，无需第三方审核。" />
+<meta name="theme-color" content="#0b1220" />
+<link rel="icon" type="image/svg+xml" href="../site/logo.svg" />
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; background: #0b1220; color: #e6edf7; line-height: 1.7; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 32px 20px 64px; }
+  a { color: #8fd0ff; }
+  h1 { font-size: 30px; margin: 8px 0 6px; }
+  h2 { font-size: 21px; margin: 34px 0 10px; }
+  p { margin: 8px 0; }
+  .muted { color: #9fb3cc; font-size: 14px; }
+  .card { background: #111c31; border: 1px solid #22314f; border-radius: 14px; padding: 18px 20px; margin: 14px 0; }
+  .mono { font-family: ui-monospace, Consolas, "SFMono-Regular", Menlo, monospace; word-break: break-all; }
+  .url { font-size: 15px; background: #0b1424; border: 1px solid #263b5f; border-radius: 10px; padding: 12px 14px; }
+  .fp { font-size: 13px; color: #cfe0ff; }
+  button.copy { margin-top: 10px; background: #1e3a66; color: #e6edf7; border: 1px solid #35619c; border-radius: 8px; padding: 7px 14px; cursor: pointer; font-size: 14px; }
+  button.copy:hover { background: #274b80; }
+  ol, ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { background: #0b1424; border: 1px solid #22314f; border-radius: 5px; padding: 1px 6px; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #22314f; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #142238; }
+  .note { border-left: 3px solid #4f9cff; padding: 10px 14px; background: #101c30; border-radius: 0 10px 10px 0; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .top nav a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="../index.html">← 返回 LanLink 官网</a>
+    <nav><a href="../downloads.html">文件下载</a><a href="../security.html">安全设计</a><a href="https://github.com/likebe1-1/lan-transfer-android" target="_blank" rel="noopener">源码仓库 ↗</a></nav>
+  </div>
+
+  <h1>LanLink 自建 F-Droid 仓库</h1>
+  <p class="muted">保留开发者签名 · F-Droid 客户端直接安装与更新 · 无需第三方审核</p>
+
+  <div class="card">
+    <p><strong>仓库地址</strong>（添加到 F-Droid 客户端）：</p>
+    <div class="url mono" id="repoUrl">https://likebe1-1.github.io/lan-transfer-android/fdroid/repo</div>
+    <button class="copy" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('https://likebe1-1.github.io/lan-transfer-android/fdroid/repo').then(()=>{this.textContent='已复制 ✓'})">复制仓库地址</button>
+    <p style="margin-top:16px"><strong>仓库签名密钥指纹</strong>（SHA-256，添加后可在仓库详情核对）：</p>
+    <div class="fp mono">B8:A8:84:B9:A4:36:2F:89:31:80:3D:AA:66:51:63:8E:CD:F4:4C:5F:46:0F:3B:9F:AF:14:A2:A6:7D:3B:72:93</div>
+  </div>
+
+  <h2>如何添加</h2>
+  <ol>
+    <li>打开 <strong>F-Droid</strong> 客户端（或 Neo Store / Droid-ify 等兼容客户端）；</li>
+    <li>进入 <strong>设置 → 仓库（Repositories）</strong>，点右上角 <strong>+</strong>（添加仓库）；</li>
+    <li>粘贴上面的仓库地址，确认添加；首次会显示仓库签名指纹，请核对是否与上方一致；</li>
+    <li>返回首页，下拉刷新，搜索 <strong>LanLink</strong> 安装；</li>
+    <li>之后仓库更新时，客户端会自动提示更新。</li>
+  </ol>
+  <p class="muted">若客户端提示“仓库无效/无法验证签名”，请确认地址以 <code>/fdroid/repo</code> 结尾且没有多余空格；也可以先用浏览器打开 <a href="repo/index.html">repo/index.html</a> 确认仓库索引可访问。</p>
+
+  <h2>这个仓库里是什么</h2>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>应用版本</td><td>LanLink 2.3.3（versionCode 14），APK 由开发者密钥签名（CN=LanTransfer）</td></tr>
+    <tr><td>分发 flavor</td><td><code>fdroid</code>：关闭应用内更新、移除 <code>REQUEST_INSTALL_PACKAGES</code>，更新由 F-Droid 客户端负责</td></tr>
+    <tr><td>更新方式</td><td>本仓库随 GitHub Release 同步；客户端刷新仓库后提示更新</td></tr>
+    <tr><td>与官网版关系</td><td>同一 <code>applicationId</code>、同一签名 → 可与 GitHub / Gitee / 官网版本<strong>互相覆盖安装</strong>，数据保留</td></tr>
+    <tr><td>仓库索引</td><td>标准 F-Droid 索引：<code>index-v1.jar</code> / <code>index-v2.json</code> / <code>entry.json</code>，由仓库密钥签名</td></tr>
+  </table>
+  <div class="note">
+    <strong>为什么不用 IzzyOnDroid / F-Droid 主库？</strong>
+    IzzyOnDroid 因 AI 辅助开发政策拒绝了本应用（已在仓库文档记录）；F-Droid 主库会使用其自有密钥重签，切换渠道需卸载重装。
+    自建仓库保留开发者签名，并可在桌面端用 F-Droid 客户端直接更新，作为官方分发渠道的补充。
+  </div>
+
+  <h2>直接下载（备用）</h2>
+  <p>如不想添加仓库，可直接下载本仓库内 APK：<a href="repo/com.manst.lantransfer_14.apk">com.manst.lantransfer_14.apk</a>（约 12.3 MB，SHA-256 见 <a href="repo/index-v1.json">index-v1.json</a>）。</p>
+
+  <h2>仓库维护</h2>
+  <p class="muted">发版后运行 <code>python scripts/fdroid_repo.py</code> 即可用最新 fdroid flavor APK 刷新本仓库（脚本会更新索引、签名并同步到 docs/fdroid/repo）。仓库签名密钥保存在本地 <code>~/.lanlink/fdroid-repo-keystore.p12</code>，请离线备份——丢失后已添加仓库的用户将无法继续收到更新。</p>
+</div>
+</body>
+</html>
