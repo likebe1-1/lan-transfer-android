@@ -1,35 +1,35 @@
 {
   "versionCode": 14,
   "versionName": "2.3.3",
-  "changelog": "LanLink v2.3.3：依赖升级（Kotlin 2.4.21、coroutines 1.11.0、Apache MINA SSHD 2.20.1、BouncyCastle 1.87、Commons Net 3.13.0）；新增自建 F-Droid 仓库（保留开发者签名，可用 F-Droid 客户端添加更新）。",
+  "changelog": "LanLink v2.3.3：依赖升级（Kotlin 2.4.21、coroutines 1.11.0、Apache MINA SSHD 2.20.1、BouncyCastle 1.87、Commons Net 3.13.0）；全新应用图标（节点 + 双向箭头）；新增自建 F-Droid 仓库（保留开发者签名，可用 F-Droid 客户端添加更新）。",
   "releasePageUrl": "https://github.com/likebe1-1/lan-transfer-android/releases/tag/v2.3.3",
   "lanzouUrl": "https://wwbds.lanzoum.com/b0139vopuf",
   "lanzouPassword": "1234",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "size": 12880037,
-      "sha256": "ba4fc52007064ce85bf2e83be2bfa617f51247a40ad762b314b45be1eef2f70c",
+      "size": 12880077,
+      "sha256": "7e696c8322719aaacecfe372887c99c3acdc8e4990ba38b48207080703d08bb0",
       "urls": [
         "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-arm64-v8a.apk"
       ]
     },
     {
       "abi": "armeabi-v7a",
-      "size": 12877195,
-      "sha256": "900dcf581af636b59061ee6ba2bafba58380c6469a875a373edb330915512035",
+      "size": 12877235,
+      "sha256": "ed5ccfee4e7c9f31e317d7b4666f152a49fb6dd8c8add89cb28b9dc6d56bf59a",
       "urls": [
         "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-armeabi-v7a.apk"
       ]
     },
     {
       "abi": "universal",
-      "size": 12930110,
-      "sha256": "52587b2397d93f050e499080e8715771f3e337f5957fd4b4751ce30382957a05",
+      "size": 12930150,
+      "sha256": "6f75ded8ca4753439605aafc0d6c13790b37e8137ae8bfad5b362a2a7dbd77eb",
       "urls": [
         "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-universal.apk"
       ]
     }
   ],
-  "sig": "kxf8R+lYcfxggE7cLD0RRpU8many6MUq33OuspcHwK8xmwjEvQhZkJG4AhPX4hngLqKY4fn4EFzV/es35aw/Cg=="
+  "sig": "xxNhVfMRrhD8W4qWs1cLVI/p6JhbBCOXlzttgOiy9G9upJL1qM2CJwiAEseobLgQqcCSLVbMrfwH0KDB+ablBw=="
 }

@@ -28,7 +28,12 @@ https://likebe1-1.github.io/lan-transfer-android/fdroid/repo
 - 应用 APK 仍由开发者密钥（CN=LanTransfer）签名，与官网/GitHub/Gitee 版本可直接互相覆盖安装；
 - 无需第三方审核，后续版本随 GitHub Release 同步更新仓库。
 
-## 三、升级说明
+## 三、全新应用图标
+
+- 更换为全新图标：**两端节点 + 双向箭头**（局域网直传），蓝白配色，适配自适应图标（含单色图标）；
+- 同步更新：启动器图标、应用内图标、商店图标（fastlane）、自建 F-Droid 仓库图标、官网 logo 与宣传图。
+
+## 四、升级说明
 
 - 直接覆盖安装，无需卸载，配置与历史记录保留；
 - 应用内更新：App 右上角「检查更新」；
