@@ -1,44 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- LanLink 图标（v2.3.3 新方案）：两端节点 + 双向箭头（局域网直传） -->
+<!-- LanLink 图标：两台设备 + 双向箭头（局域网直传） -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- 左节点（白） -->
+    <!-- 左设备（白） -->
     <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M31.3,54 m -6.3,0 a 6.3,6.3 0 1,0 12.6,0 a 6.3,6.3 0 1,0 -12.6,0" />
-    <!-- 右节点（浅蓝） -->
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.6"
+        android:strokeLineJoin="round"
+        android:pathData="M30.5,36 L38.5,36 A4.5,4.5 0 0 1 43,40.5 L43,67.5 A4.5,4.5 0 0 1 38.5,72 L30.5,72 A4.5,4.5 0 0 1 26,67.5 L26,40.5 A4.5,4.5 0 0 1 30.5,36 Z" />
+    <!-- 右设备（浅蓝） -->
     <path
-        android:fillColor="#FF8FD0FF"
-        android:pathData="M76.6,54 m -6.3,0 a 6.3,6.3 0 1,0 12.6,0 a 6.3,6.3 0 1,0 -12.6,0" />
+        android:fillColor="#00000000"
+        android:strokeColor="#FF8FD0FF"
+        android:strokeWidth="3.6"
+        android:strokeLineJoin="round"
+        android:pathData="M69.5,36 L77.5,36 A4.5,4.5 0 0 1 82,40.5 L82,67.5 A4.5,4.5 0 0 1 77.5,72 L69.5,72 A4.5,4.5 0 0 1 65,67.5 L65,40.5 A4.5,4.5 0 0 1 69.5,36 Z" />
     <!-- 上行：白色箭头（左 → 右） -->
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="3.5"
+        android:strokeWidth="3.2"
         android:strokeLineCap="round"
-        android:pathData="M43.5,48.3 L62.5,48.3" />
+        android:pathData="M48,48 L57,48" />
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="3.5"
+        android:strokeWidth="3.2"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M61.5,43.9 L66.6,48.3 L61.5,52.7" />
+        android:pathData="M55,44.5 L60.5,48 L55,51.5" />
     <!-- 下行：浅蓝箭头（右 → 左） -->
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FF8FD0FF"
-        android:strokeWidth="3.5"
+        android:strokeWidth="3.2"
         android:strokeLineCap="round"
-        android:pathData="M64.4,59.7 L45.4,59.7" />
+        android:pathData="M60,60 L51,60" />
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FF8FD0FF"
-        android:strokeWidth="3.5"
+        android:strokeWidth="3.2"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M46.4,55.2 L41.3,59.7 L46.4,64.2" />
+        android:pathData="M53,56.5 L47.5,60 L53,63.5" />
 </vector>
