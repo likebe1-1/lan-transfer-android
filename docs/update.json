@@ -1,35 +1,35 @@
 {
-  "versionCode": 13,
-  "versionName": "2.3.2",
-  "changelog": "LanLink v2.3.2：性能专项 + 安全加固：自动协议顺序改为 FTPS→SFTP→SCP；下载直写 MediaStore 去掉双重写盘；传输并发可配置（默认 5 路）；SFTP 大文件多通道下载与 MINA SSHD 上传引擎（≥8MiB）；SCP 上传流水线；下载前预分配；敏感页面禁止截屏（FLAG_SECURE）；release 日志剥离；显式网络安全配置（禁明文 HTTP）。单元测试增至 437。",
-  "releasePageUrl": "https://github.com/likebe1-1/lan-transfer-android/releases/tag/v2.3.2",
+  "versionCode": 14,
+  "versionName": "2.3.3",
+  "changelog": "LanLink v2.3.3：依赖升级（Kotlin 2.4.21、coroutines 1.11.0、Apache MINA SSHD 2.20.1、BouncyCastle 1.87、Commons Net 3.13.0）；新增自建 F-Droid 仓库（保留开发者签名，可用 F-Droid 客户端添加更新）。",
+  "releasePageUrl": "https://github.com/likebe1-1/lan-transfer-android/releases/tag/v2.3.3",
   "lanzouUrl": "https://wwbds.lanzoum.com/b0139vopuf",
   "lanzouPassword": "1234",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "size": 11170977,
-      "sha256": "e0e5c57067242cb92674b75c1eb3512e8c502ef6e567e7482fd2769f9614195d",
+      "size": 12880037,
+      "sha256": "ba4fc52007064ce85bf2e83be2bfa617f51247a40ad762b314b45be1eef2f70c",
       "urls": [
-        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.2/LanLink-v2.3.2-arm64-v8a.apk"
+        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-arm64-v8a.apk"
       ]
     },
     {
       "abi": "armeabi-v7a",
-      "size": 11168135,
-      "sha256": "90ff4c5478c716f17bbed9e463cafa7280c0e286d1aaac4d31e8788ff79898a3",
+      "size": 12877195,
+      "sha256": "900dcf581af636b59061ee6ba2bafba58380c6469a875a373edb330915512035",
       "urls": [
-        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.2/LanLink-v2.3.2-armeabi-v7a.apk"
+        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-armeabi-v7a.apk"
       ]
     },
     {
       "abi": "universal",
-      "size": 11221050,
-      "sha256": "9bd320172a32a3d9a64c9beb4e79d6aa1bfbc3052938a8463c6d8dcfc2002178",
+      "size": 12930110,
+      "sha256": "52587b2397d93f050e499080e8715771f3e337f5957fd4b4751ce30382957a05",
       "urls": [
-        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.2/LanLink-v2.3.2-universal.apk"
+        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-universal.apk"
       ]
     }
   ],
-  "sig": "BL+7luKM+v7gTLNYhCMEOCDMRlHjB+oqGipeSwlNu5V7SKyhExGys2dNnS0tJ3O8kqe5z/7LMOD4g7jQrKdbCA=="
+  "sig": "kxf8R+lYcfxggE7cLD0RRpU8many6MUq33OuspcHwK8xmwjEvQhZkJG4AhPX4hngLqKY4fn4EFzV/es35aw/Cg=="
 }
