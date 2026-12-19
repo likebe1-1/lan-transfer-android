@@ -4,6 +4,14 @@
 > 包名：com.manst.lantransfer（覆盖安装可直接保留数据）
 > 发布日期：2026-12-19
 
+> ⚠️ **更新方式提示**：**如果下载此安装包，无法安全地取得更新，建议使用 F-Droid 安装。**
+> F-Droid 客户端可校验仓库签名并自动提示更新；直接下载的 APK 虽保留应用内更新（HTTPS + Ed25519 清单签名 + APK 校验），
+> 但仍建议优先添加本项目的自建 F-Droid 仓库，由 F-Droid 客户端负责安装与更新。
+>
+> 自建仓库地址：`https://likebe1-1.github.io/lan-transfer-android/fdroid/repo`
+> 仓库签名指纹（SHA-256）：`B8:A8:84:B9:A4:36:2F:89:31:80:3D:AA:66:51:63:8E:CD:F4:4C:5F:46:0F:3B:9F:AF:14:A2:A6:7D:3B:72:93`
+> 添加步骤见：https://likebe1-1.github.io/lan-transfer-android/fdroid/index.html
+
 ## 本次更新
 
 ### 图标换新：浅蓝底 + 双设备双向箭头
