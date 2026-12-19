@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-18T23:07:43+08:00",
+  "generatedAt": "2026-12-19T08:33:44+08:00",
   "repo": "likebe1-1/lan-transfer-android",
   "version": 1,
   "files": [
+    {
+      "id": "v2.3.4/LanLink-v2.3.4-universal.apk",
+      "name": "LanLink-v2.3.4-universal.apk",
+      "tag": "v2.3.4",
+      "size": 12930198,
+      "sha256": "14ce9b1735d372eddd235759f5c51fca6aa5ff3a6862a1b7fba299156f8a5e73",
+      "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.4/LanLink-v2.3.4-universal.apk",
+      "downloadCount": 0,
+      "publishedAt": "2026-12-19T00:32:44Z",
+      "mirrorable": true
+    },
+    {
+      "id": "v2.3.4/LanLink-v2.3.4-armeabi-v7a.apk",
+      "name": "LanLink-v2.3.4-armeabi-v7a.apk",
+      "tag": "v2.3.4",
+      "size": 12877283,
+      "sha256": "a4b6860c06784d0340a2d06f91d7549be0ab49370a02061c01508187f644ad16",
+      "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.4/LanLink-v2.3.4-armeabi-v7a.apk",
+      "downloadCount": 0,
+      "publishedAt": "2026-12-19T00:32:44Z",
+      "mirrorable": true
+    },
+    {
+      "id": "v2.3.4/LanLink-v2.3.4-arm64-v8a.apk",
+      "name": "LanLink-v2.3.4-arm64-v8a.apk",
+      "tag": "v2.3.4",
+      "size": 12880125,
+      "sha256": "9af0476c297ac08c9c616178d42cddce1e2f7ee42b10807fc2d7f2ffca8067ef",
+      "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.4/LanLink-v2.3.4-arm64-v8a.apk",
+      "downloadCount": 0,
+      "publishedAt": "2026-12-19T00:32:44Z",
+      "mirrorable": true
+    },
     {
       "id": "v2.3.3/LanLink-v2.3.3-universal.apk",
       "name": "LanLink-v2.3.3-universal.apk",
@@ -10,7 +43,7 @@
       "size": 12930194,
       "sha256": "81e111d1cc63315684d971d62c63e96b728795bbcbadfbfd14bf9088c44aeb70",
       "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-universal.apk",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "publishedAt": "2026-12-18T15:06:09Z",
       "mirrorable": true
     },
@@ -21,7 +54,7 @@
       "size": 12877279,
       "sha256": "14b3a8a149ce81ca40e90edf69a4233b643f75526e65f06676c5b10fdd334ba0",
       "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-armeabi-v7a.apk",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "publishedAt": "2026-12-18T15:06:09Z",
       "mirrorable": true
     },
@@ -32,7 +65,7 @@
       "size": 12880121,
       "sha256": "652ba734eb67ba5a534adce7eeb6e3242e1af377f25276212b084fe122991248",
       "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-arm64-v8a.apk",
-      "downloadCount": 0,
+      "downloadCount": 4,
       "publishedAt": "2026-12-18T15:06:09Z",
       "mirrorable": true
     },
@@ -164,7 +197,7 @@
       "size": 11119049,
       "sha256": "ef9bc0c76316e05924d20ede54d1b7079e53bfea866e11c07765ff7bd52f980b",
       "url": "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.2.0/LanLink-v2.2.0-arm64-v8a.apk",
-      "downloadCount": 30,
+      "downloadCount": 33,
       "publishedAt": "2026-11-15T09:19:41Z",
       "mirrorable": true
     },
