@@ -1,35 +1,35 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3.3",
-  "changelog": "LanLink v2.3.3：依赖升级（Kotlin 2.4.21、coroutines 1.11.0、Apache MINA SSHD 2.20.1、BouncyCastle 1.87、Commons Net 3.13.0）；全新应用图标（两台设备 + 双向箭头）；新增自建 F-Droid 仓库（保留开发者签名，可用 F-Droid 客户端添加更新）。",
-  "releasePageUrl": "https://github.com/likebe1-1/lan-transfer-android/releases/tag/v2.3.3",
+  "versionCode": 15,
+  "versionName": "2.3.4",
+  "changelog": "LanLink v2.3.4：应用图标换新：浅蓝渐变背景 + 双设备双向箭头（启动器/商店/F-Droid 仓库/官网同步更新）；功能与 v2.3.3 一致。",
+  "releasePageUrl": "https://github.com/likebe1-1/lan-transfer-android/releases/tag/v2.3.4",
   "lanzouUrl": "https://wwbds.lanzoum.com/b0139vopuf",
   "lanzouPassword": "1234",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "size": 12880121,
-      "sha256": "652ba734eb67ba5a534adce7eeb6e3242e1af377f25276212b084fe122991248",
+      "size": 12880125,
+      "sha256": "9af0476c297ac08c9c616178d42cddce1e2f7ee42b10807fc2d7f2ffca8067ef",
       "urls": [
-        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-arm64-v8a.apk"
+        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.4/LanLink-v2.3.4-arm64-v8a.apk"
       ]
     },
     {
       "abi": "armeabi-v7a",
-      "size": 12877279,
-      "sha256": "14b3a8a149ce81ca40e90edf69a4233b643f75526e65f06676c5b10fdd334ba0",
+      "size": 12877283,
+      "sha256": "a4b6860c06784d0340a2d06f91d7549be0ab49370a02061c01508187f644ad16",
       "urls": [
-        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-armeabi-v7a.apk"
+        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.4/LanLink-v2.3.4-armeabi-v7a.apk"
       ]
     },
     {
       "abi": "universal",
-      "size": 12930194,
-      "sha256": "81e111d1cc63315684d971d62c63e96b728795bbcbadfbfd14bf9088c44aeb70",
+      "size": 12930198,
+      "sha256": "14ce9b1735d372eddd235759f5c51fca6aa5ff3a6862a1b7fba299156f8a5e73",
       "urls": [
-        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.3/LanLink-v2.3.3-universal.apk"
+        "https://github.com/likebe1-1/lan-transfer-android/releases/download/v2.3.4/LanLink-v2.3.4-universal.apk"
       ]
     }
   ],
-  "sig": "Eqhp7837pclVdz0KHgP+C43qy3qwt/JErUKZLZiD5kgRQSkhN5ZQx0Jtiz24h8luwTPlYEwGQuMqk5XpdobdDQ=="
+  "sig": "05o/P4Wp58ga+qttiEiy/zX120wNN7/JnM/i3Vbp1YTQgDyHflBB8TYZHnorqQ8wcT8nHKanA5E1CcElYe9lCg=="
 }

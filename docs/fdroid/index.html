@@ -65,7 +65,7 @@
   <h2>这个仓库里是什么</h2>
   <table>
     <tr><th>项</th><th>说明</th></tr>
-    <tr><td>应用版本</td><td>LanLink 2.3.3（versionCode 14），APK 由开发者密钥签名（CN=LanTransfer）</td></tr>
+    <tr><td>应用版本</td><td>LanLink 2.3.4（versionCode 15），APK 由开发者密钥签名（CN=LanTransfer）</td></tr>
     <tr><td>分发 flavor</td><td><code>fdroid</code>：关闭应用内更新、移除 <code>REQUEST_INSTALL_PACKAGES</code>，更新由 F-Droid 客户端负责</td></tr>
     <tr><td>更新方式</td><td>本仓库随 GitHub Release 同步；客户端刷新仓库后提示更新</td></tr>
     <tr><td>与官网版关系</td><td>同一 <code>applicationId</code>、同一签名 → 可与 GitHub / Gitee / 官网版本<strong>互相覆盖安装</strong>，数据保留</td></tr>
@@ -78,7 +78,7 @@
   </div>
 
   <h2>直接下载（备用）</h2>
-  <p>如不想添加仓库，可直接下载本仓库内 APK：<a href="repo/com.manst.lantransfer_14.apk">com.manst.lantransfer_14.apk</a>（约 12.3 MB，SHA-256 见 <a href="repo/index-v1.json">index-v1.json</a>）。</p>
+  <p>如不想添加仓库，可直接下载本仓库内 APK：<a href="repo/com.manst.lantransfer_15.apk">com.manst.lantransfer_14.apk</a>（约 12.3 MB，SHA-256 见 <a href="repo/index-v1.json">index-v1.json</a>）。</p>
 
   <h2>仓库维护</h2>
   <p class="muted">发版后运行 <code>python scripts/fdroid_repo.py</code> 即可用最新 fdroid flavor APK 刷新本仓库（脚本会更新索引、签名并同步到 docs/fdroid/repo）。仓库签名密钥保存在本地 <code>~/.lanlink/fdroid-repo-keystore.p12</code>，请离线备份——丢失后已添加仓库的用户将无法继续收到更新。</p>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="window_background">#FFF7FAFC</color>
-    <color name="ic_launcher_background">#FF0E2C61</color>
-    <color name="ic_launcher_gradient_start">#FF3B8BF7</color>
-    <color name="ic_launcher_gradient_end">#FF0B3A86</color>
+    <color name="ic_launcher_background">#FFC2E2FF</color>
+    <color name="ic_launcher_gradient_start">#FFE4F3FF</color>
+    <color name="ic_launcher_gradient_end">#FF9CCFFF</color>
 </resources>

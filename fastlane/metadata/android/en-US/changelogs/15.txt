@@ -1,0 +1,1 @@
+v2.3.4: new app icon — light blue gradient background with two devices and bidirectional arrows; updated launcher, store, F-Droid repo and website.

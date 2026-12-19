@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LanLink">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3b8bf7"/><stop offset="1" stop-color="#0b3a86"/>
+      <stop offset="0" stop-color="#E4F3FF"/><stop offset="1" stop-color="#9CCFFF"/>
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)"/>
-  <rect x="12" y="17" width="11" height="30" rx="3.5" fill="none" stroke="#ffffff" stroke-width="4.2"/>
-  <rect x="41" y="17" width="11" height="30" rx="3.5" fill="none" stroke="#8fd0ff" stroke-width="4.2"/>
-  <path d="M28 27.5 H35" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M32.5 24.3 L38 27.5 L32.5 30.7" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 36.5 H29" fill="none" stroke="#8fd0ff" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M31.5 33.3 L26 36.5 L31.5 39.7" fill="none" stroke="#8fd0ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="17" width="11" height="30" rx="3.5" fill="none" stroke="#0B3A86" stroke-width="4.2"/>
+  <rect x="41" y="17" width="11" height="30" rx="3.5" fill="none" stroke="#1F6FEB" stroke-width="4.2"/>
+  <path d="M28 27.5 H35" fill="none" stroke="#0B3A86" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M32.5 24.3 L38 27.5 L32.5 30.7" fill="none" stroke="#0B3A86" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 36.5 H29" fill="none" stroke="#1F6FEB" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M31.5 33.3 L26 36.5 L31.5 39.7" fill="none" stroke="#1F6FEB" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
