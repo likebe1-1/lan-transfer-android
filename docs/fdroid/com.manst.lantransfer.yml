@@ -19,9 +19,9 @@ RepoType: git
 Repo: https://github.com/likebe1-1/lan-transfer-android
 
 Builds:
-  - versionName: 2.3.1
-    versionCode: 12
-    commit: v2.3.1
+  - versionName: 2.3.4
+    versionCode: 15
+    commit: v2.3.4
     subdir: app
     gradle:
       - fdroid
@@ -29,8 +29,8 @@ Builds:
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 2.3.1
-CurrentVersionCode: 12
+CurrentVersion: 2.3.4
+CurrentVersionCode: 15
 
 Description: |-
   LanLink turns your phone into a LAN file server <b>and</b> a file transfer client — no cloud, no account. Run an FTP, FTPS, SFTP and SCP server on the phone and connect from a PC (FileZilla, WinSCP, Windows Explorer, ssh/scp) or another phone; or use it as a client to reach your NAS or any server. Everything stays on the local network.
